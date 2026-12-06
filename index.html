@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahulat | Everyday Services</title>
+
+  <!-- Google Fonts (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Your stylesheet (always last so it can override) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav">
+
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Sahulat Logo">
+        <span>Sahulat</span>
+      </a>
+
+
+      <nav class="nav-links">
+        <a class="nav-active" href="index.html">Home</a>
+        <a href="providers.html">Find Providers</a>
+        <a href="bookings.html">My Bookings</a>
+      </nav>
+
+      <a class="button button-primary nav-cta" href="providers.html">Book a Service <span><i class="fa-solid fa-arrow-right-long"></i></span></a>
+    </div>
+
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-layout">
+
+        <div class="hero-content">
+          <span class="eyebrow"><i></i> EVERYDAY HELP, MADE SIMPLE</span>
+          <h1>Everyday services.<br><span>One simple place.</span></h1>
+          <p class="hero-description">Find trusted professionals for your home, health and daily needs. Compare
+            providers, explore clear prices and book with confidence.</p>
+
+          <div class="hero-buttons">
+            <a class="button button-primary" href="providers.html">Explore Services <span><i class="fa-solid fa-arrow-right-long"></i></span></a>
+            <a class="button button-secondary" href="#about">About us</a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-avatars">
+              <img src="images/user1.jpg" alt="User">
+              <img src="images/user2.jpg" alt="User">
+              <img src="images/user3.jpg" alt="User">
+            </div>
+            <p><strong>Trusted local providers</strong><small>Helping households across Karachi</small></p>
+          </div>
+        </div>
+
+       <div class="hero-visual">
+    <img src="images/cleaning-team.jpg"
+         alt="Professional home cleaning service">
+
+    <div class="floating-note note-top">
+        <span class="note-check"><i class="fa-solid fa-check"></i></span>
+        <span>
+            <b>Verified professionals</b>
+            <small>Quality you can trust</small>
+        </span>
+    </div>
+
+    <div class="floating-note note-bottom">
+        <span class="note-clock"><i class="fa-regular fa-clock"></i></span>
+        <span>
+            <b>Easy booking</b>
+            <small>Choose your time</small>
+        </span>
+    </div>
+</div>
+      </div>
+    </section>
+
+   
+<section class="search-strip">
+  <div class="container">
+    <form class="search-panel" action="providers.html">
+
+      <div class="search-field search-wide">
+        <label for="service">What service do you need?</label>
+        <input id="service" type="search" placeholder="Try plumber, electrician, tutor...">
+      </div>
+
+      <div class="search-field">
+        <label for="area">Your area</label>
+        <select id="area">
+          <option>All Karachi</option>
+          <option>DHA</option>
+          <option>Clifton</option>
+          <option>Gulshan-e-Iqbal</option>
+          <option>PECHS</option>
+        </select>
+      </div>
+
+      <button class="button button-primary" type="submit">
+        Search <i class="bi bi-search"></i>
+      </button>
+
+    </form>
+  </div>
+</section>
+
+
+<section class="section" id="services">
+  <div class="container">
+
+    <div class="section-heading centered">
+      <span class="eyebrow">EXPLORE SAHULAT</span>
+      <h2>What do you need help with?</h2>
+      <p>Everyday services, thoughtfully brought together.</p>
+    </div>
+
+    <div class="category-grid">
+
+      <a class="category-card" href="providers.html">
+        <span class="category-icon icon-green">
+          <i class="bi bi-house-door"></i>
+        </span>
+        <span class="category-arrow">
+          <i class="bi bi-arrow-up-right"></i>
+        </span>
+        <h3>Home Services</h3>
+        <p>Plumbing, electrical work, cleaning and more.</p>
+        <small>Explore services</small>
+      </a>
+
+      <a class="category-card" href="providers.html">
+        <span class="category-icon icon-blue">
+          <i class="bi bi-heart-pulse"></i>
+        </span>
+        <span class="category-arrow">
+          <i class="bi bi-arrow-up-right"></i>
+        </span>
+        <h3>Health</h3>
+        <p>Find care and health professionals near you.</p>
+        <small>Explore services</small>
+      </a>
+
+      <a class="category-card" href="providers.html">
+        <span class="category-icon icon-green">
+          <i class="bi bi-wallet2"></i>
+        </span>
+        <span class="category-arrow">
+          <i class="bi bi-arrow-up-right"></i>
+        </span>
+        <h3>Bills & Top-ups</h3>
+        <p>Manage everyday payments in one place.</p>
+        <small>Explore services</small>
+      </a>
+
+      <a class="category-card" href="providers.html">
+        <span class="category-icon icon-blue">
+          <i class="bi bi-mortarboard"></i>
+        </span>
+        <span class="category-arrow">
+          <i class="bi bi-arrow-up-right"></i>
+        </span>
+        <h3>Education</h3>
+        <p>Connect with tutors for every learning need.</p>
+        <small>Explore services</small>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container feature-banner">
+
+    <div>
+      <span class="eyebrow eyebrow-light">YOUR TIME MATTERS</span>
+
+      <h2>Less searching.<br>More getting things done.</h2>
+
+      <p>Discover trusted local help without the hassle.</p>
+
+      <a class="button button-white" href="providers.html">
+        Find a Provider <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+
+
+    <div class="banner-art">
+
+      <div class="banner-ring"></div>
+
+      <div class="banner-card">
+        <span>
+          <i class="bi bi-check-lg"></i>
+        </span>
+
+        <b>Service booked</b>
+        <small>Everything in one place</small>
+      </div>
+
+      <div class="banner-star">
+        <i class="bi bi-stars"></i>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!--  ABOUT US  -->
+<section class="section" id="about">
+  <div class="container about-layout">
+
+    <div class="about-visual">
+      <img src="images/about-us.jpg" alt="The Sahulat team helping a household">
+      <div class="about-badge">
+        <strong>500+</strong>
+        <span>Verified providers</span>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <span class="eyebrow">ABOUT SAHULAT</span>
+      <h2>Built to make daily life easier.</h2>
+      <p>Sahulat brings trusted local professionals and everyday services into one simple place, so every household in Karachi can find help, compare clear prices and book with confidence.</p>
+
+      <ul class="about-list">
+        <li><i class="bi bi-patch-check-fill"></i> Verified and reviewed professionals</li>
+        <li><i class="bi bi-cash-coin"></i> Clear, upfront pricing</li>
+        <li><i class="bi bi-calendar-check-fill"></i> Booking that fits your time</li>
+      </ul>
+
+      <div class="about-stats">
+        <div><strong>500+</strong><small>Providers</small></div>
+        <div><strong>4.8</strong><small>Average rating</small></div>
+        <div><strong>10k+</strong><small>Bookings made</small></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!--  SERVICES  -->
+<section class="section section-tint" id="our-services">
+  <div class="container">
+
+    <div class="section-heading centered">
+      <span class="eyebrow">OUR SERVICES</span>
+      <h2>Services for every need</h2>
+      <p>From home repairs to learning and care, find the right help in a few taps.</p>
+    </div>
+
+    <div class="svc-grid">
+
+      <article class="svc-card">
+        <div class="svc-media"><img src="images/service-plumbing.jpg" alt="Plumbing service"></div>
+        <span class="svc-icon"><i class="bi bi-droplet-half"></i></span>
+        <div class="svc-body">
+          <h3>Plumbing</h3>
+          <p>Leak repairs, tap fitting, drain cleaning and water line work.</p>
+          <a class="svc-link" href="providers.html">View service <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-media"><img src="images/service-electrical.jpg" alt="Electrical service"></div>
+        <span class="svc-icon"><i class="bi bi-lightning-charge-fill"></i></span>
+        <div class="svc-body">
+          <h3>Electrical work</h3>
+          <p>Wiring, switches, fans and safe electrical repairs at home.</p>
+          <a class="svc-link" href="providers.html">View service <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-media"><img src="images/service-cleaning.jpg" alt="Home cleaning service"></div>
+        <span class="svc-icon"><i class="bi bi-stars"></i></span>
+        <div class="svc-body">
+          <h3>Home cleaning</h3>
+          <p>Regular and deep cleaning for your rooms, kitchen and bathrooms.</p>
+          <a class="svc-link" href="providers.html">View service <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-media"><img src="images/service-ac-repair.jpg" alt="AC repair service"></div>
+        <span class="svc-icon"><i class="fa-regular fa-snowflake"></i></span>
+        <div class="svc-body">
+          <h3>AC repair</h3>
+          <p>Servicing, gas refill and repair for all kinds of air conditioners.</p>
+          <a class="svc-link" href="providers.html">View service <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-media"><img src="images/service-tutoring.jpg" alt="Home tutoring service"></div>
+        <span class="svc-icon"><i class="bi bi-mortarboard-fill"></i></span>
+        <div class="svc-body">
+          <h3>Home tutoring</h3>
+          <p>Experienced tutors for school subjects, languages and exam prep.</p>
+          <a class="svc-link" href="providers.html">View service <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-card">
+        <div class="svc-media"><img src="images/service-health.jpg" alt="Health care service"></div>
+        <span class="svc-icon"><i class="bi bi-heart-pulse-fill"></i></span>
+        <div class="svc-body">
+          <h3>Health care</h3>
+          <p>Find nurses, physiotherapists and care professionals near you.</p>
+          <a class="svc-link" href="providers.html">View service <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!--  FAQ  -->
+<section class="section" id="faq">
+  <div class="container">
+
+    <div class="section-heading centered">
+      <span class="eyebrow">GOT QUESTIONS?</span>
+      <h2>Frequently asked questions</h2>
+      <p>Everything you need to know about booking and managing services with Sahulat.</p>
+    </div>
+
+    <div class="faq-layout">
+
+      <!-- Left help panel -->
+      <aside class="faq-help">
+        <span class="faq-help-icon"><i class="bi bi-chat-dots-fill"></i></span>
+        <h3>Do you have more questions?</h3>
+        <p>Our support team can help with your bookings, payments and service questions.</p>
+        <a class="faq-help-btn" href="mailto:hello@sahulat.pk"><i class="bi bi-envelope-fill"></i> Contact support</a>
+      </aside>
+
+      <!-- Accordion (HTML + CSS only) -->
+      <div class="faq-list">
+
+        <details class="faq-item" name="faq" open>
+          <summary>What if my provider does not arrive?
+            <i class="bi bi-plus-lg"></i><i class="bi bi-dash-lg"></i>
+          </summary>
+          <p>You get a full refund if the provider does not arrive within 60 minutes of the booked slot.</p>
+        </details>
+
+        <details class="faq-item" name="faq">
+          <summary>Can I cancel or reschedule?
+            <i class="bi bi-plus-lg"></i><i class="bi bi-dash-lg"></i>
+          </summary>
+          <p>Yes. You can cancel or change your time from My Bookings before the provider is on the way.</p>
+        </details>
+
+        <details class="faq-item" name="faq">
+          <summary>How does pricing work?
+            <i class="bi bi-plus-lg"></i><i class="bi bi-dash-lg"></i>
+          </summary>
+          <p>Every provider lists clear prices up front, so you can compare before you book.</p>
+        </details>
+
+        <details class="faq-item" name="faq">
+          <summary>Which payment methods are accepted?
+            <i class="bi bi-plus-lg"></i><i class="bi bi-dash-lg"></i>
+          </summary>
+          <p>You can pay in cash after the service or use the digital payment options shown at checkout.</p>
+        </details>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  FOOTER  -->
+<footer class="footer">
+
+  <div class="container footer-main">
+
+    <div>
+      <a class="brand brand-footer" href="index.html">
+        <img src="images/sahulat-logo.png" alt="Sahulat Logo">
+        <span>Sahulat</span>
+      </a>
+      <p>Making everyday services easier for every household.</p>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Explore</h4>
+      <a href="index.html">Home</a>
+      <a href="providers.html">Find Providers</a>
+      <a href="bookings.html">My Bookings</a>
+      <a href="#about">About Us</a>
+      <a href="#faq">FAQs</a>
+    </div>
+
+    <div>
+      <h4>Categories</h4>
+      <a href="providers.html">Home Services</a>
+      <a href="providers.html">Health</a>
+      <a href="providers.html">Bills & Top-ups</a>
+      <a href="providers.html">Education</a>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li><i class="bi bi-geo-alt-fill"></i> Karachi, Pakistan</li>
+        <li><i class="bi bi-envelope-fill"></i> hello@sahulat.pk</li>
+        <li><i class="bi bi-telephone-fill"></i> +92 300 0000000</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 Sahulat. FemHack 2026.</span>
+    <span>Designed for everyday ease.</span>
+  </div>
+
+</footer>
+</main>
+</body>
+</html>
